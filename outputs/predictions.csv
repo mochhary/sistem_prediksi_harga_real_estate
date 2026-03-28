@@ -1,0 +1,6 @@
+id,type,location,carpet_area,bed_room,kitchen,living_room,dining_room,toilet,balcony,parking_area,floor,window_no,entrance_no,supplience,home_loan,wall_thick,price,Predicted_Price
+1,1,Jaipur,15600,37,1,1,1,35,34,private,36,74,2,1,1,8,29000000,27250000.0
+2,0,Lucknow,8400,19,1,1,1,18,17,public,38,36,1,1,1,6,7600000,9638000.0
+3,1,Nagpur,16000,38,1,1,1,36,35,private,37,76,2,1,1,8,30000000,27250000.0
+4,0,Indore,8600,19,1,1,1,18,17,public,39,37,1,1,1,6,7800000,10138000.0
+5,1,Thane,16400,39,1,1,1,37,36,private,38,78,2,1,1,8,31000000,27250000.0
